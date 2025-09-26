@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coca-Cola Sales Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+  <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Coca-Cola Sales Forecast</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About Project</a></li>
+        <li><a href="#">Data Analysis</a></li>
+        <li><a href="#">Reports</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="chart-section">
+      <h2>Daily Sales Trend</h2>
+      <div id="quantityChart"></div>
+    </section>
+
+    <section class="chart-section">
+      <h2>Monthly Sales Trend</h2>
+      <div id="qualityChart"></div>
+    </section>
+
+    <section class="chart-section">
+      <h2>Forecast Next 12 Months</h2>
+      <div id="forecastChart"></div>
+    </section>
+
+    <section class="options">
+      <h2>Options</h2>
+      <button onclick="downloadCSV('data/actual.csv')">Download Daily Data</button>
+      <button onclick="downloadCSV('data/cocola_monthly_sales.csv')">Download Monthly Data</button>
+      <button onclick="downloadCSV('data/forecast.csv')">Download Forecast Data</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Coca-Cola Sales Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
